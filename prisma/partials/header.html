@@ -1,0 +1,69 @@
+<div id="welcomeOverlay" class="welcome-overlay">
+  <div class="welcome-inner">
+    <div class="welcome-logo"><img src="assets/logo-icon.png" alt="PRISMA"></div>
+    <div class="welcome-word">PRISMA<span class="welcome-sub">code</span></div>
+    <div class="welcome-tag mono">Inovação que transforma</div>
+    <div class="welcome-line"></div>
+  </div>
+</div>
+<script>
+  (function () {
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var overlay = document.getElementById('welcomeOverlay');
+    if (!overlay) return;
+    try {
+      if (sessionStorage.getItem('prismaWelcomed')) { overlay.remove(); return; }
+      sessionStorage.setItem('prismaWelcomed', '1');
+    } catch (e) {}
+    if (reduced) { overlay.remove(); return; }
+    document.documentElement.classList.add('welcoming');
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { overlay.classList.add('show'); });
+    });
+    setTimeout(function () {
+      overlay.classList.add('hide');
+      setTimeout(function () {
+        document.documentElement.classList.remove('welcoming');
+        overlay.remove();
+      }, 650);
+    }, 2300);
+  })();
+</script>
+
+<div class="mesh-bg" aria-hidden="true">
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
+    <polygon points="0,0 300,0 120,220" fill="#1FD1B8" opacity="0.05"/>
+    <polygon points="300,0 620,0 460,260 120,220" fill="#2AA9D8" opacity="0.04"/>
+    <polygon points="1440,0 1440,240 1120,60" fill="#FF8A42" opacity="0.05"/>
+    <polygon points="1440,240 1440,520 1180,340" fill="#1B4C7A" opacity="0.06"/>
+    <polygon points="0,600 260,760 0,900" fill="#1FD1B8" opacity="0.04"/>
+    <polygon points="900,760 1440,650 1440,900 1000,900" fill="#2AA9D8" opacity="0.04"/>
+  </svg>
+</div>
+
+<header>
+  <nav>
+    <a class="brand" href="index.html">
+      <img src="assets/logo-icon.png" alt="Logotipo PRISMA Code">
+      <span class="brand-text"><span class="brand-name">PRISMA</span><span class="brand-sub">code</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html#servicos">Serviços</a>
+      <a href="index.html#processo">Processo</a>
+      <a href="index.html#portfolio">Portfólio</a>
+      <a href="index.html#depoimentos">Depoimentos</a>
+      <a href="index.html#sobre">Sobre</a>
+    </div>
+    <a class="btn btn-primary nav-cta" href="https://wa.me/5554997117522?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento</a>
+    <button class="burger" aria-label="Abrir menu" id="burgerBtn"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a href="index.html#servicos">Serviços</a>
+  <a href="index.html#processo">Processo</a>
+  <a href="index.html#portfolio">Portfólio</a>
+  <a href="index.html#depoimentos">Depoimentos</a>
+  <a href="index.html#sobre">Sobre</a>
+  <a class="btn btn-primary" style="justify-content:center; margin-top:12px;" href="https://wa.me/5554997117522?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento</a>
+</div>

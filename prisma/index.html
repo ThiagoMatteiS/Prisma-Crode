@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRISMA Code — Inovação que transforma</title>
+<meta name="description" content="PRISMA Code cria sites que revelam o valor real do seu negócio e transformam visita em cliente.">
+<link rel="canonical" href="https://prisma.com.br/">
+<meta name="theme-color" content="#070B12">
+
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PRISMA Code">
+<meta property="og:title" content="PRISMA Code — Inovação que transforma">
+<meta property="og:description" content="PRISMA Code cria sites que revelam o valor real do seu negócio e transformam visita em cliente.">
+<meta property="og:image" content="https://prisma.com.br/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://prisma.com.br/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PRISMA Code — Inovação que transforma">
+<meta name="twitter:description" content="PRISMA Code cria sites que revelam o valor real do seu negócio e transformam visita em cliente.">
+<meta name="twitter:image" content="https://prisma.com.br/assets/og-image.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Google Analytics (GA4): descomente e troque G-XXXXXXXXXX pelo ID real
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+-->
+</head>
+<body>
+<div id="welcomeOverlay" class="welcome-overlay">
+  <div class="welcome-inner">
+    <div class="welcome-logo"><img src="assets/logo-icon.png" alt="PRISMA"></div>
+    <div class="welcome-word">PRISMA<span class="welcome-sub">code</span></div>
+    <div class="welcome-tag mono">Inovação que transforma</div>
+    <div class="welcome-line"></div>
+  </div>
+</div>
+<script>
+  (function () {
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var overlay = document.getElementById('welcomeOverlay');
+    if (!overlay) return;
+    try {
+      if (sessionStorage.getItem('prismaWelcomed')) { overlay.remove(); return; }
+      sessionStorage.setItem('prismaWelcomed', '1');
+    } catch (e) {}
+    if (reduced) { overlay.remove(); return; }
+    document.documentElement.classList.add('welcoming');
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { overlay.classList.add('show'); });
+    });
+    setTimeout(function () {
+      overlay.classList.add('hide');
+      setTimeout(function () {
+        document.documentElement.classList.remove('welcoming');
+        overlay.remove();
+      }, 650);
+    }, 2300);
+  })();
+</script>
+
+<div class="mesh-bg" aria-hidden="true">
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
+    <polygon points="0,0 300,0 120,220" fill="#1FD1B8" opacity="0.05"/>
+    <polygon points="300,0 620,0 460,260 120,220" fill="#2AA9D8" opacity="0.04"/>
+    <polygon points="1440,0 1440,240 1120,60" fill="#FF8A42" opacity="0.05"/>
+    <polygon points="1440,240 1440,520 1180,340" fill="#1B4C7A" opacity="0.06"/>
+    <polygon points="0,600 260,760 0,900" fill="#1FD1B8" opacity="0.04"/>
+    <polygon points="900,760 1440,650 1440,900 1000,900" fill="#2AA9D8" opacity="0.04"/>
+  </svg>
+</div>
+
+<header>
+  <nav>
+    <a class="brand" href="index.html">
+      <img src="assets/logo-icon.png" alt="Logotipo PRISMA Code">
+      <span class="brand-text"><span class="brand-name">PRISMA</span><span class="brand-sub">code</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html#servicos">Serviços</a>
+      <a href="index.html#processo">Processo</a>
+      <a href="index.html#portfolio">Portfólio</a>
+      <a href="index.html#depoimentos">Depoimentos</a>
+      <a href="index.html#sobre">Sobre</a>
+    </div>
+    <a class="btn btn-primary nav-cta" href="https://wa.me/5554997117522?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento</a>
+    <button class="burger" aria-label="Abrir menu" id="burgerBtn"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a href="index.html#servicos">Serviços</a>
+  <a href="index.html#processo">Processo</a>
+  <a href="index.html#portfolio">Portfólio</a>
+  <a href="index.html#depoimentos">Depoimentos</a>
+  <a href="index.html#sobre">Sobre</a>
+  <a class="btn btn-primary" style="justify-content:center; margin-top:12px;" href="https://wa.me/5554997117522?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento</a>
+</div>
+
+<main id="home">
+<section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Seu negócio, do jeito que você sempre <span class="grad">sonhou</span>.</h1>
+        <p class="lead">Do primeiro rascunho ao site no ar, cuidamos de cada detalhe pra essa ideia finalmente ganhar vida — com o mesmo padrão que você está vendo agora.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/5554997117522?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+          <a class="btn btn-ghost" href="#portfolio">Ver portfólio</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-item"><b>100%</b><span>do padrão que você vê aqui, aplicado ao seu site</span></div>
+          <div class="proof-item"><b>&lt; 48h</b><span>para a primeira proposta</span></div>
+          <div class="proof-item"><b>1</b><span>ponto de contato do início ao ar</span></div>
+        </div>
+      </div>
+      <div class="crystal-stage" aria-hidden="true">
+        <div class="beam"></div>
+        <canvas id="crystalCanvas"></canvas>
+      </div>
+    </div>
+    <div class="scroll-cue mono" aria-hidden="true"><span>role</span><span class="line"></span></div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <p>Este site foi construído pela <strong>PRISMA</strong> — é a demonstração mais direta do que entregamos.</p>
+    </div>
+  </div>
+
+  <section class="pad" id="servicos">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="mono">Serviços &amp; planos</span>
+        <h2>Um plano para cada estágio do seu negócio.</h2>
+        <p>Sem pacote genérico. Cada plano resolve um problema específico — de colocar a marca no ar até sustentar um site que já vende todos os dias.</p>
+      </div>
+      <div class="plans">
+        <div class="plan" data-reveal>
+          <h3>Essencial</h3>
+          <p class="desc">Para quem precisa sair do "sem site" com uma presença profissional e rápida de colocar no ar.</p>
+          <ul>
+            <li>Site de até 5 páginas</li>
+            <li>Design responsivo (mobile, tablet, desktop)</li>
+            <li>Botão de WhatsApp e Instagram integrados</li>
+            <li>Otimização básica para Google</li>
+            <li>Entrega em até 10 dias úteis</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/5554997117522?text=Quero%20saber%20mais%20sobre%20o%20plano%20Essencial" target="_blank" rel="noopener">Falar sobre este plano</a>
+        </div>
+        <div class="plan feat" data-reveal>
+          <h3>Profissional</h3>
+          <p class="desc">Para negócios que vivem de captar cliente pelo site: mais páginas, mais prova social, mais conversão.</p>
+          <ul>
+            <li>Site de até 10 páginas</li>
+            <li>Seção de portfólio ou cases sob medida</li>
+            <li>Formulário de contato com automação de resposta</li>
+            <li>Copywriting orientado a conversão</li>
+            <li>SEO técnico completo</li>
+            <li>30 dias de suporte pós-lançamento</li>
+          </ul>
+          <a class="btn btn-primary" href="https://wa.me/5554997117522?text=Quero%20saber%20mais%20sobre%20o%20plano%20Profissional" target="_blank" rel="noopener">Falar sobre este plano</a>
+        </div>
+        <div class="plan" data-reveal>
+          <h3>Sob Medida</h3>
+          <p class="desc">Para operações maiores: e-commerce, sistemas internos, integrações e evolução contínua do site.</p>
+          <ul>
+            <li>Loja virtual ou área logada</li>
+            <li>Integrações (pagamento, CRM, planilhas, ERP)</li>
+            <li>Design exclusivo, sem templates</li>
+            <li>Plano de manutenção e evolução mensal</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://wa.me/5554997117522?text=Quero%20descrever%20meu%20projeto" target="_blank" rel="noopener">Descrever meu projeto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad section-light" id="processo">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="mono">Como funciona</span>
+        <h2>Um ciclo, não uma linha de chegada.</h2>
+        <p>Trabalhamos no ciclo PDCA — cada lançamento alimenta o próximo ciclo de melhoria, em vez de terminar no "site no ar".</p>
+      </div>
+      <div class="wheel-block">
+        <div class="pdca-wheel" id="pdcaWheel" data-reveal>
+          <svg viewBox="0 0 240 240" aria-hidden="true">
+            <path class="arc arc-0" d="M120,26 A94,94 0 0,1 214,120" />
+            <path class="arc arc-1" d="M214,120 A94,94 0 0,1 120,214" />
+            <path class="arc arc-2" d="M120,214 A94,94 0 0,1 26,120" />
+            <path class="arc arc-3" d="M26,120 A94,94 0 0,1 120,26" />
+            <g id="wheelDotGroup">
+              <circle class="wheel-dot" cx="120" cy="26" r="6" />
+            </g>
+          </svg>
+          <div class="wheel-hub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.4M21 12a9 9 0 0 1-15.5 6.4"/><path d="M17 3v4h-4M7 21v-4h4"/></svg>
+          </div>
+          <span class="wheel-badge b0"><span>1</span></span>
+          <span class="wheel-badge b1"><span>2</span></span>
+          <span class="wheel-badge b2"><span>3</span></span>
+          <span class="wheel-badge b3"><span>4</span></span>
+        </div>
+        <div class="wheel-text" data-reveal>
+          <span class="kicker" id="pdcaKicker">Planejar</span>
+          <h3 id="pdcaTitle">Descoberta &amp; briefing</h3>
+          <p id="pdcaDesc">Entendemos seu negócio, seu cliente e o que o site precisa provar. Sai daqui um briefing e um prazo fechado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="portfolio">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="mono">Portfólio</span>
+        <h2>Sites reais, feitos pela PRISMA e no ar agora.</h2>
+        <p>Nosso portfólio ainda está crescendo — mas estes projetos já estão publicados e atendendo clientes de verdade.</p>
+      </div>
+      <div class="cases-grid">
+        <article class="case" data-reveal>
+          <div class="case-logo-box">
+            <img src="assets/maninho-logo.png" alt="Logo Maninho Imóveis">
+          </div>
+          <div class="case-info">
+            <span class="mono">Imobiliária · Site institucional</span>
+            <h3>Maninho Imóveis</h3>
+            <p>Site institucional desenvolvido pela PRISMA para a Maninho Imóveis.</p>
+            <a class="btn btn-primary" href="https://maninhoimoveis.com.br" target="_blank" rel="noopener">Visitar site ↗</a>
+          </div>
+        </article>
+        <article class="case" data-reveal>
+          <div class="case-logo-box">
+            <img src="assets/mdp-icon.png" alt="Logo MDP — Método DIPP de Programação">
+          </div>
+          <div class="case-info">
+            <span class="mono">Educação · Linguagem de programação</span>
+            <h3>MDP</h3>
+            <p>Site institucional desenvolvido pela PRISMA para a MDP — Método DIPP de Programação.</p>
+            <a class="btn btn-primary" href="https://mdp.dev.br" target="_blank" rel="noopener">Visitar site ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad section-light" id="depoimentos">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="mono">Depoimentos</span>
+        <h2>Todo negócio começa com uma ideia. O site é o que a torna real.</h2>
+        <p>É esse o efeito que buscamos em cada projeto — o retorno de quem já colocou o próprio negócio no ar com a gente.</p>
+      </div>
+      <div class="testi-row">
+        <div class="testi" data-reveal>
+          <p class="quote">O site ficou exatamente como a gente precisava: rápido, direto e fácil de mexer. Hoje é a primeira coisa que mandamos pra quem quer conhecer a Maninho Imóveis.</p>
+          <div class="testi-who"><div class="avatar avatar-logo"><div class="avatar-logo-inner"><img src="assets/maninho-icon.png" alt="Maninho Imóveis"></div></div><div><b>Maninho Imóveis</b><span>Imobiliária</span></div></div>
+        </div>
+        <div class="testi" data-reveal>
+          <p class="quote">A parceria com a PRISMA deixou a gente livre pra focar 100% no nosso produto — a linguagem de programação mais atual do mercado. A parte visual, a gente confia de olhos fechados.</p>
+          <div class="testi-who"><div class="avatar avatar-logo"><div class="avatar-logo-inner"><img src="assets/mdp-icon.png" alt="MDP"></div></div><div><b>MDP</b><span>Método DIPP de Programação</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="sobre">
+    <div class="wrap about">
+      <div class="about-visual" data-reveal>
+        <img src="assets/logo.png" alt="Símbolo PRISMA">
+      </div>
+      <div data-reveal>
+        <span class="mono" style="color:var(--cyan);">Sobre a Prisma</span>
+        <h2 style="margin-top:14px;">Fazemos o site que provaria o próprio trabalho — porque é o que fazemos com o nosso.</h2>
+        <p>A PRISMA nasceu de uma ideia simples: <strong>uma empresa que vende sites precisa ter o melhor site do mercado.</strong> Não como vitrine, mas como prova. Se o nosso não convence, por que o seu deveria?</p>
+        <p>Trabalhamos com negócios que já têm algo de valor para mostrar — um serviço, um produto, uma reputação — e que precisam de um site capaz de deixar isso visível em segundos, não em parágrafos.</p>
+        <p>Cada projeto passa pelas mesmas quatro etapas, com um único ponto de contato do briefing ao lançamento — sem repasse entre equipes, sem perder contexto pelo caminho.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="contato">
+    <div class="wrap">
+      <div class="cta-final" data-reveal>
+        <h2>Pronto para ter um site que representa o nível do seu trabalho?</h2>
+        <p>Fale agora pelo WhatsApp e receba a primeira proposta em até 48 horas.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="https://wa.me/5554997117522?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+          <a class="btn btn-ghost" href="https://instagram.com/prismacode.dev" target="_blank" rel="noopener">Ver no Instagram</a>
+        </div>
+        <p class="cta-alt">ou envie um e-mail para <a href="mailto:prismacode039@gmail.com">prismacode039@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="assets/logo-icon.png" alt="PRISMA Code"><span class="brand-text"><span class="brand-name">PRISMA</span><span class="brand-sub">code</span></span></div>
+        <p class="tag">Inovação que transforma. Sites que revelam o valor do seu negócio e convertem visita em cliente.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Navegação</h4>
+        <a href="index.html#servicos">Serviços</a>
+        <a href="index.html#processo">Processo</a>
+        <a href="index.html#portfolio">Portfólio</a>
+      </div>
+      <div class="foot-col">
+        <h4>Empresa</h4>
+        <a href="index.html#depoimentos">Depoimentos</a>
+        <a href="index.html#sobre">Sobre</a>
+        <a href="index.html#contato">Contato</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5554997117522" target="_blank" rel="noopener">(54) 99711-7522</a>
+        <a href="mailto:prismacode039@gmail.com">prismacode039@gmail.com</a>
+        <a href="https://instagram.com/prismacode.dev" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 PRISMA. Todos os direitos reservados. · <a href="privacidade.html" style="color:inherit; text-decoration:underline;">Política de Privacidade</a></span>
+      <div class="social-row">
+        <a href="https://instagram.com/prismacode.dev" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+        <a href="https://wa.me/5554997117522" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5554997117522?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#04140F"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.11-1.34C8.55 21.5 10.24 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.2 14.15c-.22.62-1.28 1.2-1.78 1.28-.46.07-1.03.1-1.66-.1-.38-.12-.87-.28-1.5-.55-2.64-1.14-4.36-3.8-4.5-3.98-.13-.18-1.07-1.42-1.07-2.7 0-1.28.67-1.9.9-2.16.23-.26.5-.32.67-.32.17 0 .33 0 .48.01.15.01.36-.06.56.43.22.53.73 1.83.8 1.96.07.13.11.29.02.46-.1.18-.15.29-.29.45-.14.16-.3.35-.42.47-.14.14-.29.29-.13.56.17.28.75 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.05.18-.18.75-.87.95-1.17.2-.29.4-.24.66-.14.27.09 1.72.81 2.02.96.29.14.49.22.56.34.07.13.07.72-.15 1.34z"/></svg>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
